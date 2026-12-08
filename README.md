@@ -20,7 +20,7 @@ Instead of relying only on the language model's existing knowledge, the system:
 8. Generates an answer grounded in the retrieved documents
 9. Evaluates retrieval performance using test questions
 
-### Architecture
+## Architecture
 
 ```text
 National Grid PDFs
